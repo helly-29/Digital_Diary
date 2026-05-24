@@ -1,0 +1,71 @@
+/* style.css */
+
+body{
+  font-family:Arial;
+  background:#ffdce5;
+  display:flex;
+  justify-content:center;
+  padding:40px;
+}
+
+.container{
+  width:400px;
+  background:white;
+  padding:20px;
+  border-radius:20px;
+}
+
+h1{
+  text-align:center;
+}
+
+input,
+textarea,
+select,
+button{
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+textarea{
+  height:120px;
+}
+
+button{
+  background:#ff8fab;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+.entry-card{
+  background:#ffeef2;
+  padding:10px;
+  margin-top:10px;
+  border-radius:10px;
+}
+
+#diary-section{
+  display:none;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+    background: rgba(215, 26, 209, 0.25);
+    backdrop-filter: blur(10px);
+
+    color: #5b4b7a;
+    text-align: center;
+
+    padding: 15px 0;
+    font-size: 18px;
+
+    border-top: 1px solid rgba(255,255,255,0.3);
+}
